@@ -293,6 +293,20 @@ export default function App() {
 
         </div>
 
+        {/* AADS AD UNIT 2445647 */}
+        <div id="aads-ad-container" className="w-full flex flex-col items-center justify-center gap-1.5 mt-2 mb-4 animate-fadeIn">
+          <div className="text-[9px] text-zinc-600 tracking-wider uppercase font-mono">
+            {lang === 'tr' ? 'Sponsorlu' : 'Sponsored'}
+          </div>
+          <div id="frame" style={{ width: '100%', margin: 'auto', position: 'relative', zIndex: 9999 }}>
+            <iframe 
+              data-aa="2445647" 
+              src="https://acceptable.a-ads.com/2445647/?size=Adaptive"
+              style={{ border: 0, padding: 0, width: '70%', height: '90px', overflow: 'hidden', display: 'block', margin: 'auto' }}
+            />
+          </div>
+        </div>
+
       </div>
     </div>
   );
