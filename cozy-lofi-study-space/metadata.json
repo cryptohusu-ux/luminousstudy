@@ -1,0 +1,6 @@
+{
+  "name": "Cozy Lofi Study Space",
+  "description": "Lofi müzikleri, ortam sesleri, Pomodoro sayacı, kronometre ve görev listesiyle donatılmış, odaklanmayı artıran şık ve özelleştirilebilir ders çalışma alanı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
